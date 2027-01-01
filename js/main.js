@@ -207,9 +207,9 @@
   });
   function showFinderResult(el) {
     el.textContent =
-      tr("js.finder-showing", "Showing partner pantries near") + " " +
+      tr("js.finder-showing", "Partner pantries would be listed here for") + " " +
       (el.dataset.zip || tr("js.finder-your-area", "your area")) + " — " +
-      tr("js.finder-live-map", "this live map connects to RRFB's partner-agency database.");
+      tr("js.finder-live-map", "this is a demo and didn't search. Need food now? Call 866.327.0267.");
     el.classList.add("show");
   }
   // Re-render a shown result after a language switch (the toggle resets the

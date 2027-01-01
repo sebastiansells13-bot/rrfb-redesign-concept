@@ -228,8 +228,8 @@ window.I18N_DATA = {
     "es": "Buscar"
   },
   "index.try-87109-results-connect-to": {
-    "en": "Try \"87109\" — results connect to the live partner-agency locator.",
-    "es": "Pruebe con \"87109\": los resultados se conectan con el localizador de agencias asociadas en vivo."
+    "en": "Demo only \u2014 this concept doesn't search real pantries. Need food now? Call 866.327.0267.",
+    "es": "Solo demostración: este concepto no busca despensas reales. ¿Necesita comida ahora? Llame al 866.327.0267."
   },
   "index.when-the-fridge-is-empty": {
     "en": "When the fridge is empty at the end of the month, knowing there's a pantry down the road — stocked because of this food bank — means my kids still get dinner. That's not a small thing. That's everything.",
@@ -548,8 +548,8 @@ window.I18N_DATA = {
     "es": "Le mostraremos las despensas asociadas, distribuciones móviles y comedores para personas mayores más cercanos, con sus horarios y qué llevar (por lo general, nada más que usted)."
   },
   "get-help.try-88001-this-demo-connects": {
-    "en": "Try \"88001\" — this demo connects to the live partner locator on the real site.",
-    "es": "Pruebe con \"88001\": esta demostración se conecta con el localizador de socios en vivo del sitio oficial."
+    "en": "Demo only \u2014 this concept doesn't search real pantries. Need food now? Call 866.327.0267.",
+    "es": "Solo demostración: este concepto no busca despensas reales. ¿Necesita comida ahora? Llame al 866.327.0267."
   },
   "get-help.programs": {
     "en": "Programs",
@@ -1517,16 +1517,16 @@ window.I18N_DATA = {
     "es": "comidas"
   },
   "js.finder-showing": {
-    "en": "Showing partner pantries near",
-    "es": "Mostrando despensas asociadas cerca de"
+    "en": "Partner pantries would be listed here for",
+    "es": "Aquí aparecerían las despensas asociadas para"
   },
   "js.finder-your-area": {
     "en": "your area",
     "es": "su zona"
   },
   "js.finder-live-map": {
-    "en": "this live map connects to RRFB's partner-agency database.",
-    "es": "este mapa en vivo se conecta con la base de datos de agencias asociadas de RRFB."
+    "en": "this is a demo and didn't search. Need food now? Call 866.327.0267.",
+    "es": "esto es una demostración y no hizo ninguna búsqueda. ¿Necesita comida ahora? Llame al 866.327.0267."
   },
   "nav.home": {
     "en": "Home",

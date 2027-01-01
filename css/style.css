@@ -285,7 +285,7 @@ html.i18n-pending body{visibility:hidden;}
   background:linear-gradient(135deg,var(--cream-300),var(--cream-200));
   border-radius:var(--radius-lg);padding:48px;display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;
 }
-@media (max-width:860px){.finder-band{grid-template-columns:1fr;padding:32px;}}
+@media (max-width:860px){.finder-band{grid-template-columns:minmax(0,1fr);padding:32px;}}
 .finder-form{display:flex;gap:10px;flex-wrap:wrap;background:var(--white);padding:8px;border-radius:999px;box-shadow:var(--shadow-sm);}
 .finder-form input{
   flex:1;min-width:160px;border:none;background:transparent;padding:12px 18px;font-size:1rem;font-family:var(--font-body);
